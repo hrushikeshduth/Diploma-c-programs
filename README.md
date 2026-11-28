@@ -366,3 +366,7 @@ learnt : how to assign memory adress to pointer
 Nov 26
 files :value_which_a_pointer_points_to.c
 
+Nov 28:
+files:working_of_pointers.c
+
+
