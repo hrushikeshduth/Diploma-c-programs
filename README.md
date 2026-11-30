@@ -369,4 +369,7 @@ files :value_which_a_pointer_points_to.c
 Nov 28:
 files:working_of_pointers.c
 
+nov 30:
+files:struct.c
+
 
