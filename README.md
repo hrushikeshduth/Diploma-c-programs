@@ -372,4 +372,5 @@ files:working_of_pointers.c
 nov 30:
 files:struct.c
 
-
+Dec 3:
+Arrays_of_struct.c
