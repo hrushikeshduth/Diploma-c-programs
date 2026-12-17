@@ -374,3 +374,6 @@ files:struct.c
 
 Dec 3:
 Arrays_of_struct.c
+
+Dec 17:
+files:file_in.c
