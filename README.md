@@ -377,3 +377,6 @@ Arrays_of_struct.c
 
 Dec 17:
 files:file_in.c
+ 
+dec 19
+files:swap_two_numbers_using_pointers.c
