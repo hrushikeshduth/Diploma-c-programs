@@ -381,7 +381,8 @@ files:file_in.c
 dec 19:
 files:swap_two_numbers_using_pointers.c
 
-
 dec 22:
 files:primenumbers_from_1_To_N.c
 
+dec 23:
+files:perfect_number_checker.c
