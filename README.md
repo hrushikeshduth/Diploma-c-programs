@@ -386,3 +386,7 @@ files:primenumbers_from_1_To_N.c
 
 dec 23:
 files:perfect_number_checker.c
+
+dec 25:
+files:Bubble_sorting_array_asceding_descending.c
+learnt:bubble sorting technique
